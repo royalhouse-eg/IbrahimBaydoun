@@ -1,4 +1,4 @@
-:root{
+z:root{
   --bg:#ffffff;
   --text:#111;
   --muted:#6b6b6b;
@@ -571,3 +571,39 @@ a{color:inherit; text-decoration:none}
   border:1px solid rgba(255,255,255,.15);
 }
 .wa-float i{font-size:22px}
+/* === Header Layout Fix === */
+
+.header .container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  direction:ltr;
+}
+
+/* الاسم شمال */
+.header .site-name{
+  margin:0;
+  font-size:16px;
+  font-weight:600;
+  white-space:nowrap;
+}
+
+/* السوشيال يمين */
+.header .social-icons{
+  flex:0 !important;
+  display:flex;
+  justify-content:flex-end !important;
+  gap:10px;
+  margin:0;
+}
+
+/* حذف زرار التلت شرط */
+.header .menu-toggle{
+  display:none !important;
+}
+
+/* اخفاء المنيو */
+.header .nav{
+  display:none !important;
+}
